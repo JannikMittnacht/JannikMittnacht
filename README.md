@@ -10,8 +10,9 @@ using finite-difference schemes, and on the Wilson depression of sunspots.
 ### Projects
 - **[Bachelor's thesis](https://github.com/JannikMittnacht/Bachelors_Thesis/blob/main/Bachelorarbeit_Jannik_Mittnacht.pdf)** –
   *Application of Finite Difference Method to Improve the Inference of Hydrostatic Plasma
-  Pressure in Sunspots* (supervisor: [J. M. Borrero](https://www.leibniz-kis.de/en/lehre/dr-juan-borrero), KIS;
-examiner: [S. Bartels](https://uni-freiburg.de/aam-en/agba/), University of Freiburg)·
+  Pressure in Sunspots*
+  (supervisor: [J. M. Borrero](https://www.leibniz-kis.de/en/lehre/dr-juan-borrero), KIS;
+   examiner: [S. Bartels](https://uni-freiburg.de/aam-en/agba/), University of Freiburg) ·
   [code](https://github.com/JannikMittnacht/Bachelors_Thesis)
 - **Paper** *(in preparation)* – *Improving pressure and density determination in sunspots*
   (Mittnacht & Borrero)
